@@ -1,0 +1,151 @@
+---
+title: "CV"
+---
+
+# Ryan Sandford, MPH
+
+603.867.8496 \| [rysandford\@gmail.com](mailto:rysandford@gmail.com) \| [LinkedIn Profile](https://www.linkedin.com/in/ryan-sandford-mph-56835568/)
+
+## CAREER PROFILE
+
+Senior epidemiologist with 10+ years of experience supporting infectious disease surveillance, outbreak response, and serological research in the United States and sub-Saharan Africa. Extensive experience supporting epidemiological investigations and disease surveillance for mpox, COVID-19, malaria, and Ebola. At the U.S. Centers for Disease Control and Prevention (CDC), collaborate with domestic and international partners to strengthen surveillance systems, advance genomic surveillance, standardize data workflows, and support rapid, data-driven public health decision-making using advanced R programming, Excel, and REDCap. **Seeking doctoral training in Epidemiology to deepen expertise in cohort study design, serological analysis, and advanced statistical modeling, with an emphasis on infectious disease epidemiology and population-level disease dynamics.**
+
+## PROFESSIONAL EXPERIENCE
+
+**Poxvirus & Rabies Branch, Division of High Consequence Pathogens & Pathology, U.S. Centers for Disease Control and Prevention (CDC)** \| Remote
+
+*Epidemiologist III* \| January 2025–Present
+
+- Lead case investigations and apply advanced R programming and spatial analytics to characterize trends across 37,000+ U.S. mpox cases, informing public health programming and clinical decision-making.
+
+- Conduct disease trend analyses using nonparametric data from the Democratic Republic of the Congo (DRC), improving hotspot identification strategies and strengthening DHIS2 reporting.
+
+- Develop automated situation reports (sitrep) for rapid analysis of mpox line-list data, reducing reporting workload by 80%.
+
+- Coordinate patient consultations and interpret clinical and genomic data, including through phylogenetic analysis.
+
+- Collaborate with state epidemiologists to strengthen mpox surveillance practices across the United States.
+
+- Develop Shiny applications and national surveillance dashboards to improve data management and public health reporting systems.
+
+**2024 Clade I Mpox Response, U.S. CDC** \| Washington, DC
+
+*Deputy Team Lead, Regional Coordination* \| May 2024–January 2025
+
+- Led the Clade I mpox regional coordination team within the CDC emergency response task force, providing technical support and facilitating coordination with the U.S. Agency for International Development (USAID) and the Department of State (DoS).
+
+- Monitored 15,000+ Clade I mpox cases and developed concise, comprehensive situation reports for National Security Council (NSC) briefings.
+
+- Analyzed epidemiological data across 10 countries to identify response research priorities and develop recommendations supporting evidence-based decision-making.
+
+- Oversaw a \$6 million portfolio of emergency response funding (IDRRRF) across mpox preparedness activities in the Republic of the Congo, Central African Republic, Burundi, Rwanda, Angola, Zambia, and Uganda.
+
+- Strengthened emergency response preparedness and surveillance capabilities in countries bordering the DRC.
+
+**Emergency Response Capacity Team, U.S. CDC** \| Atlanta, GA
+
+*Emergency Response Training Coordinator* \| September 2023–May 2024
+
+- Developed public health emergency and disaster management training initiatives in India, successfully launching two pilot programs for community health workers.
+
+- Coordinated the expansion of the Public Health Emergency Response Training (PHERT) program across 15+ countries, supporting training in surveillance, infection prevention and control (IPC), and laboratory practices.
+
+- Designed a comprehensive Water, Sanitation, and Hygiene (WASH) toolkit to support standardized water quality monitoring.
+
+**Division of Parasitic Diseases & Malaria, U.S. CDC** \| Atlanta, GA
+
+*ORISE Fellow* \| May 2022–September 2023
+
+- Conducted COVID-19 serological research using dried blood spot (DBS) samples, establishing a noninvasive approach to measuring SARS-CoV-2 antibodies.
+
+- Designed a novel multiplex bead assay protocol optimized for dried blood spot specimens.
+
+- Processed and analyzed 300 serological samples to characterize coronavirus antibody responses.
+
+*Graduate Research Assistant & Paul D. Coverdell Fellow* \| October 2021–May 2022
+
+- Led genomic surveillance of malaria-associated mutations as part of a therapeutic efficacy study in Uganda.
+
+- Managed and analyzed more than 2,800 clinical samples for malaria genotyping using PCR techniques to monitor antimalarial drug resistance.
+
+**Proposals and Reports, International Justice Mission** \| Washington, DC
+
+*Senior Lead* \| January 2020–August 2021
+
+- Developed and secured more than \$15 million in grant and proposal funding for international NGO programs.
+
+- Served as the North America regional representative for COVID-19 relief efforts.
+
+**President's Malaria Initiative (U.S. CDC/USAID)** \| Kigali, Rwanda
+
+*Senior Malaria Coordinator* \| January 2019–January 2020
+
+- Analyzed epidemiological and molecular data on K13 artemisinin-resistance mutations in *Plasmodium falciparum* infections.
+
+- Conducted malaria death audits and data quality assurance (DQA) assessments in district-level hospitals.
+
+- Developed Rwanda's 2019 Annual Malaria Report in collaboration with the Rwanda Biomedical Centre.
+
+- Led strategic planning and evaluation efforts for community health worker e-learning and refresher training programs.
+
+- Coordinated Ebola preparedness and infection prevention and control activities with IntraHealth International.
+
+**STOMPing Out Malaria in Rwanda** \| Ruhango, Rwanda
+
+*National Malaria Coordinator* \| November 2018–January 2020
+
+- Delivered technical malaria prevention training to more than 100 Peace Corps Volunteers.
+
+- Supervised the Kigoma Initiative, reaching more than 400 coffee farmers through targeted malaria prevention interventions.
+
+- Led the development of a malaria prevention evaluation framework using focus groups with coffee farmer cooperatives.
+
+**U.S. Peace Corps** \| Ruhango, Rwanda
+
+*Peace Corps Volunteer* \| September 2016–November 2018
+
+- Led a PEPFAR-funded training program that expanded HIV testing access to more than 1,200 students.
+
+- Collaborated with local government to implement cell-wide nutrition training across 10 villages, reaching more than 50 households and 500 community members.
+
+- Facilitated focus groups with more than 200 coffee farmers in Nyamagabe District, conducting participatory sessions on malaria prevention behaviors tailored to local agricultural practices and supporting the adoption of preventive measures.
+
+## EDUCATIONAL BACKGROUND
+
+**Emory University** \| Atlanta, GA
+
+Master of Public Health (MPH), Global Epidemiology \| May 2023
+
+**Saint Anselm College** \| Manchester, NH
+
+Bachelor of Arts (BA), English; Minors in Communications and Music, *magna cum laude* \| May 2015
+
+## PUBLICATIONS
+
+- Sandford, R., et al. **Monkeypox Surveillance, United States—2024–2025.** *Morbidity and Mortality Weekly Report (MMWR).* Manuscript in preparation.
+
+- Sandford, R., et al. **Linear Analysis of IgG Antibody Response Dynamics to SARS-CoV-2.** *Influenza and Other Respiratory Viruses.*
+
+- Sandford, R. **Global Surveillance Monitoring of MPXV Cases.** [Interactive global surveillance dashboard](https://ste7.shinyapps.io/sankey_who/).
+
+- Wallace, R., et al. **Economic Impact of the Decentralization of Key Rabies Prevention Infrastructure in the United States.** *American Journal of Public Health.* Manuscript in preparation.
+
+- Sumner, K., et al. **SARS-CoV-2 Antibody Concentrations Associated with COVID-19 Protection.** *Journal of Infectious Diseases.*
+
+- Uwimana, A., et al. **Presence of K13 561H Artemisinin Resistance Mutations in *Plasmodium falciparum* Infections in Rwanda.** *The Lancet.*
+
+## PROFESSIONAL CERTIFICATIONS & TRAINING
+
+- Adult and Pediatric First Aid/CPR/AED
+
+- Human Subjects Research (RCR) Training
+
+- Biomedical Research Training
+
+- Good Clinical Practice and International Council for Harmonisation (GCP/ICH) Training
+
+- Biomedical Research and RCR Combined Training
+
+- Teaching English as a Foreign Language (TEFL) Certification
+
+- Ebola Prevention Training and Protocols
